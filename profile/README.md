@@ -44,7 +44,7 @@ Available features depend on the plan. [View features and pricing](https://ruqor
 
 ## Contact
 
-| | |
+| Contact | Details |
 | :--- | :--- |
 | **Website** | [ruqora.com](https://ruqora.com) |
 | **Email** | [support@ruqora.com](mailto:support@ruqora.com) |
